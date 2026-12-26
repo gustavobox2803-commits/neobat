@@ -1,0 +1,8 @@
+{
+  "name": "Remix NeoBat",
+  "description": "Frontend retrô estilo RetroBat completa com carrossel de sistemas, scraping de mídia, navegação por controle, BIOS, emuladores, ports de PC e RetroAchievements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
